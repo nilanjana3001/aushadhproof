@@ -143,8 +143,8 @@ Combination-conflict alerts · price anomaly alerts · RFID reader support · wa
 
 ## Team - Ami Tomake Valobasi
 
-| Name | Role |
-|------|------|
+| Name and  Role |
+
 | Souvik Dey (team lead) -- OpenCV engine , Flask backend , database, JavaScript , deployment, project management, representative,organisation and manegment, idea explorer , promting ai. Presented the introduction and problem statement. |
 
 | Nilanjana Acharyya -- Frontend (HTML,CSS), testing, main GitHub repo setup and collaborate teammates, main theme idea, pitch, helped with deployment, prompting ai, presentation .Presented medicine information, safety warnings and reminders. |
